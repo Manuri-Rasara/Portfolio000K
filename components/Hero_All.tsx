@@ -236,7 +236,7 @@ const WhyChooseUsSection = () => {
                     </p>
                     {/* BTN   */}
                     <div className="border-2 p-2 border-dashed w-fit rounded-full mt-6 ml-12 md:ml-2">
-                        <button className="flex item-center justify-center gap-2 bg-white text-gray-900 p-3 rounded-full font-bold text-lg shadow-xl rotate-3 transition-all saturate-200 ease-in
+                        <button className="flex item-center justify-center gap-2 bg-transparency text-white p-3 rounded-full font-bold text-lg shadow-xl rotate-3 transition-all saturate-200 ease-in
                      hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer">  <BiLaugh size={28} />Kavindi </button>
                     </div>
                 </div>
@@ -294,7 +294,7 @@ const ServicesSection = () => {
             </div>
             {/* BTN  */}
             <div className="self-end mt-16 p-2 mr-30 rounded-full border-2 border-zinc-100 border-dashed">
-                <button className="bg-white text-gray-900 px-6 py-3 rounded-full font-bold text-lg shadow-xl -rotate-3 hover:rotate-0 transition-all saturate-200 duration-200 ease-in hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer">
+                <button className="bg-transparent text-white px-6 py-3 rounded-full font-bold text-lg shadow-xl -rotate-3 hover:rotate-0 transition-all saturate-200 duration-200 ease-in hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer">
                     my own frequency
                 </button>
             </div>

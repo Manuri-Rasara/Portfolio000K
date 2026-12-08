@@ -118,7 +118,7 @@ const worksData = [
         id: 1,
         title: "Creating professional banners for Thumb Thrift",
         desc: "Our Client Thumb Thrift needed banners for their website, so we used AI to generate professional banners for them",
-        imgUrl: "https://cdn.21st.dev/assets/mirror/c4/c4ba3bb8cac8d63c62b4648ddeafeff57dace2d119399faa6f1a7741a57b5969.jpg",
+        imgUrl: "./assets/project_img/Thunder-Back.webp",
         rotation: "-rotate-1",
         bagePosition: "-bottom-6 -left-8 rotate-80",
     },
@@ -127,7 +127,7 @@ const worksData = [
         title: "Generative AI Solutions on Fiverr",
         desc: "We also provide these services on platforms like Fiverr, Upwork, and Freelancer.",
         imgUrl:
-            "https://cdn.21st.dev/assets/mirror/c4/c4ba3bb8cac8d63c62b4648ddeafeff57dace2d119399faa6f1a7741a57b5969.jpg",
+            "./assets/project_img/UI-Blue-Portfolio.png",
         rotation: "rotate-3 lg:mt-20",
         bagePosition: "-top-6 -left-7 rotate-10",
     },
@@ -135,7 +135,7 @@ const worksData = [
         id: 3,
         title: "N8N Automation Services",
         desc: "We provide N8N automation services to help our clients automate their workflows and save time.",
-        imgUrl: "https://cdn.21st.dev/assets/mirror/c4/c4ba3bb8cac8d63c62b4648ddeafeff57dace2d119399faa6f1a7741a57b5969.jpg",
+        imgUrl: "./assets/project_img/UI-Johndoe-Portfolio-Black.png",
         rotation: "-rotate-6 ",
         bagePosition: "-bottom-6 -right-7 rotate-10",
     },
@@ -174,10 +174,10 @@ const Header = () => {
     return (
         <header className='relative p-4 sm:p-6 flex w-full justify-between items-center max-w-7xl mx-auto z-10 text-xs sm:text-sm font-medium pr-2'>
             <div className="flex items-center space-x-2">
-                <div className="size-8 bg-white rounded-full flex items-center justify-center text-gray-800 font-bold text-base">
-                    M
+                <div className="size-8 bg-[#a7ff12] rounded-full flex items-center justify-center text-gray-800 font-bold text-base">
+                    K
                 </div>
-                <span className="opacity-90 text-base">Kavi</span>
+                <span className="opacity-90 text-base">Kavi J.</span>
             </div>
             {/* Navbar  */}
             <nav className="hidden md:flex space-x-6 opacity-75 ">
@@ -190,7 +190,7 @@ const Header = () => {
 
             <div className="md:hidden">
                 {/* Hamburger menu for smaller screen */}
-                <LuMenu className="text-white" />
+                <LuMenu className="text-white" size="28" />
             </div>
         </header>
     )
@@ -313,7 +313,7 @@ const PortfolioSection = () => {
                                 {!item.imgUrl && "Mock Image"}
                             </span>
                             {/* Bandge Image  */}
-                            <img src="/bandage.svg" alt="decoration" className={`absolute ${item.bagePosition ? item.bagePosition : "-bottom-6 -right-7 rotate-10"} size-20`} />
+                            {/* <img src="/bandage.svg" alt="decoration" className={`absolute ${item.bagePosition ? item.bagePosition : "-bottom-6 -right-7 rotate-10"} size-20`} /> */}
                         </div>
                         <p className="text-gray-900 text-lg font-bold mt-4">
                             {item.title}

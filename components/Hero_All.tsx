@@ -1,3 +1,7 @@
+import { cacheLife } from "next/cache";
+
+import { BiLaugh, BiSmile } from "react-icons/bi";
+import { CgSmileMouthOpen } from "react-icons/cg";
 import { FaFacebook } from "react-icons/fa";
 import { GoProject } from "react-icons/go";
 import {
@@ -216,7 +220,7 @@ const HeroSection = () => {
 }
 const WhyChooseUsSection = () => {
     return (
-        <section className="relative py-10 mt-6 bg-[#02242E] sm:py-20 rounded-md flex flex-col items-center justify-center">
+        <section className="relative py-10 mt-6 bg-[#02242E]  sm:py-20 rounded-md flex flex-col items-center justify-center">
             <RotationLabel text="Why Me" bgColor={COLORS.lightGreen} className='mb-10 -rotate-6 z-10' clipColor='bg-[#02242E]' pinPosition='left-25 -top-7 rotate-20' />
             <div className="grid md:grid-cols-2 gap-12 w-full max-w-4xl mt-8 md:mt-12">
                 <div className="space-y-6 text-center md:text-left">
@@ -225,8 +229,8 @@ const WhyChooseUsSection = () => {
                     </p>
                     {/* BTN   */}
                     <div className="border-2 p-2 border-dashed w-fit rounded-full mt-6">
-                        <button className="bg-white text-gray-900 p-3 rounded-full font-bold text-lg shadow-xl rotate-3 transition-all saturate-200 ease-in
-                     hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer"> Kavindi</button>
+                        <button className="flex item-center justify-center gap-2 bg-white text-gray-900 p-3 rounded-full font-bold text-lg shadow-xl rotate-3 transition-all saturate-200 ease-in
+                     hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer">  <BiLaugh size={28} />Kavindi </button>
                     </div>
                 </div>
                 {/* Mobile Layour For Stats  */}
@@ -332,7 +336,9 @@ const CTASection = () => {
         </section>
     )
 }
-const Footer = () => {
+const Footer = async () => {
+    "use cache";
+    cacheLife("days");
     return (
         <footer className="relative z-10 p-4 md:p-6 max-w-7xl mx-auto flex flex-col md:flex-row justify-between font-medium opacity-70 border-t border-gray-700 mt-8">
             <div className="flex items-center space-x-2 mb-4 sm:mb-0">

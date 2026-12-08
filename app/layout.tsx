@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: "/Og.png",
         width: 1200,
         height: 630,
         alt: "Kavindi - Graphic Designer & Digital Content Creator",

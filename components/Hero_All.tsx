@@ -234,7 +234,7 @@ const WhyChooseUsSection = () => {
                         Creativity with purpose. <br />  Designs with impact.
                     </p>
                     {/* BTN   */}
-                    <div className="border-2 p-2 border-dashed w-fit rounded-full mt-6">
+                    <div className="border-2 p-2 border-dashed w-fit rounded-full mt-6 ml-12 md:ml-2">
                         <button className="flex item-center justify-center gap-2 bg-white text-gray-900 p-3 rounded-full font-bold text-lg shadow-xl rotate-3 transition-all saturate-200 ease-in
                      hover:bg-transparent hover:text-zinc-50 border border-transparent hover:border-zinc-300 cursor-pointer">  <BiLaugh size={28} />Kavindi </button>
                     </div>

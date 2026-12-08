@@ -21,7 +21,7 @@ const socialLinks = [
     {
         name: "Facebook",
         icon: FaFacebookF,
-        url: "https://www.facebook.com/YOUR-USERNAME",
+        url: "https://www.facebook.com/#",
     },
     {
         name: "GitHub",

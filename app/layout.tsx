@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kavindi | Graphic Designer & Digital Creator",
     description:
-      "Creative visuals, meaningful stories, and ideas that leave a mark.",
+      "Creative visuals, meaningful stories",
     images: ["/Og.png"],
   },
 };

@@ -220,7 +220,13 @@ const HeroSection = () => {
 }
 const WhyChooseUsSection = () => {
     return (
-        <section className="relative py-10 mt-6 bg-[#02242E]  sm:py-20 rounded-md flex flex-col items-center justify-center">
+        <section className="relative py-10 mt-6
+  bg-[#02242E]/60
+  backdrop-blur-xl
+  border border-white/10
+  shadow-xl
+  sm:py-20 rounded-xl
+  flex flex-col items-center justify-center">
             <RotationLabel text="Why Me" bgColor={COLORS.lightGreen} className='mb-10 -rotate-6 z-10' clipColor='bg-[#02242E]' pinPosition='left-25 -top-7 rotate-20' />
             <div className="grid md:grid-cols-2 gap-12 w-full max-w-4xl mt-8 md:mt-12">
                 <div className="space-y-6 text-center md:text-left">
@@ -256,7 +262,7 @@ const WhyChooseUsSection = () => {
 }
 const ServicesSection = () => {
     return (
-        <section className="py-10 bg-[#02242E] rounded-md sm:py-20 flex flex-col items-center justify-center">
+        <section className="mt-10 py-10 bg-[#02242E]/60 backdrop-blur-xl border border-white/10 shadow-xl rounded-xl sm:py-20 flex flex-col items-center justify-center">
             {/* <p className='text-lg sm:text-xl opacity-75 mb-4'>
                 Not what we make
             </p> */}

@@ -241,10 +241,10 @@ const WhyChooseUsSection = () => {
                 </div>
                 {/* Mobile Layour For Stats  */}
                 <div className='flex flex-col space-y-4 md:hidden px-4 '>
-                    <MobileStatsCard value={"2+"} label="Money Raised" rotation="rotate-2" className="self-end" />
-                    <MobileStatsCard value={"$12+"} label="Design Award" rotation="-rotate-3" className="self-start" />
-                    <MobileStatsCard value={"400+"} label="Our Clients" rotation="rotate-1" className="self-end" />
-                    <MobileStatsCard value={"425+"} label="Projects Completed" rotation="-rotate-2" className="self-start" />
+                    <MobileStatsCard value={"2+"} label="Working Experience" rotation="rotate-2" className="self-end" />
+                    <MobileStatsCard value={"100%"} label="Thoughtful Creativity" rotation="-rotate-3" className="self-start" />
+                    <MobileStatsCard value={"Creatvity"} label="Purposeful Design" rotation="rotate-1" className="self-end" />
+                    <MobileStatsCard value={"Unique"} label="Creative Vission" rotation="-rotate-2" className="self-start" />
                 </div>
                 {/* Desktop Layout for stats  */}
                 <div className="hidden md:block relative h-72">

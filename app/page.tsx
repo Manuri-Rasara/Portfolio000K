@@ -2,6 +2,7 @@ import HeroSectionwithPixelBackground from "@/public/components/hero";
 import Image from "next/image";
 import My_Hero_All from "@/public/components/My_Hero_All";
 import WhatsAppIcon from "../public/assets/WhatsAppIconLogo.png";
+import SocialLinks from "@/components/SocialMedia";
 
 
 export default function Home() {
@@ -10,6 +11,8 @@ export default function Home() {
       {/* <HeroSectionwithPixelBackground/> */}
 
       <My_Hero_All />
+
+
 
       <a
         href="https://wa.me/94787531134?text=Hello%20Manuri%2C%20I%E2%80%99m%20interested%20in%20your%20design%20and%20development%20services.%20I%E2%80%99d%20love%20to%20connect%20and%20discuss%20a%20project."

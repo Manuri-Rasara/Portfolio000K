@@ -14,6 +14,7 @@ import {
     LuMenu,
     LuPenTool,
 } from "react-icons/lu";
+import SocialLinks from "./SocialMedia";
 
 const COLORS = {
     bgTeal: "#01303C",
@@ -349,11 +350,10 @@ const Footer = async () => {
         <footer className="relative z-10 p-4 md:p-6 max-w-7xl mx-auto flex flex-col md:flex-row justify-between font-medium opacity-70 border-t border-gray-700 mt-8">
             <div className="flex items-center space-x-2 mb-4 sm:mb-0">
                 {/* Icon */}
-                <div className="size-8 bg-white rounded-full flex items-center justify-center text-gray-800 font-bold text-sm">K</div>
+
+                <SocialLinks />
                 {/* Text */}
-                <span className="text-sm">
-                    Kavidi Jayaweera © 2026. Made with 🩵
-                </span>
+
             </div>
             <div className="flex space-x-4 md:space-x-6">
                 <a href="" className="hover:opacity-100 transition-all duration-200 ease-in hover:text-lime-300 hover:underline underline-offset-2 hover:-translate-y-1">Why Me?</a>
